@@ -21,16 +21,16 @@ The graphic elements are made by us.
 ### Snake
 Every snake part is divided in the code and saved as a bitmap.
 
-![Snake](.\images/snake/snake_4.png)
+![Snake](./images/snake/snake_4.png)
 
 ### Foods
-![Snake](.\images/snake/food3.png)
+![Food1](./images/snake/food3.png)
 
-![Snake](.\images/snake/food2.png)
+![Food2](./images/snake/food2.png)
 
-![Snake](.\images/snake/food1.png)
+![Food3](./images/snake/food1.png)
 
 ### Background
 The background is made using grass tiles.
 
-![Grass tile](.\images/snake/grass3.png)
+![Grass tile](./images/snake/grass3.png)
