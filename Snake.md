@@ -1,5 +1,3 @@
-# Snake
-
 ## How to play
 The player maneuvers a snake. Each time the snake eats a piece of food, its tail grows longer, making the game increasingly difficult. The snake should avoid hitting its own body or the wall. The user controls the direction of the snake's head (up, down, left, or right), and the snake's body follows. The player cannot stop the snake from moving while the game is in progress, and cannot make the snake go in reverse.
 
