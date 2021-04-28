@@ -11,6 +11,8 @@ Here you can find how to play the game and graphic that we used.
 * [Pong](./Pong.md)
 * [Breakout](./Breakout.md)
 
+[breakout](./Breakout.md)
+
 Main menu:
 * [Main menu](./Main%20Menu.md)
 
