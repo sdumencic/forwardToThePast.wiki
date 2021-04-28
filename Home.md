@@ -5,24 +5,24 @@ This mobile application contains 5 arcade games made in Android Studio.
 # Games
 
 Here you can find how to play the game and graphic that we used.
-* [Snake](./Snake.md)
-* [Space Invaders](./Space%20Invaders.md)
-* [Tetris](./Tetris.md)
-* [Pong](./Pong.md)
+* [Snake](https://github.com/sdumencic/forwardToThePast/wiki/Snake)
+* [Space Invaders](https://github.com/sdumencic/forwardToThePast/wiki/Space-Invaders)
+* [Tetris](https://github.com/sdumencic/forwardToThePast/wiki/Tetris)
+* [Pong](https://github.com/sdumencic/forwardToThePast/wiki/Pong)
 * [Breakout](https://github.com/sdumencic/forwardToThePast/wiki/Breakout)
 
 Main menu:
-* [Main menu](./Main%20Menu.md)
+* [Main menu](https://github.com/sdumencic/forwardToThePast/wiki/Main-Menu)
 
 # Requirements and problems
 Here you find the requirements for this project and the problems that we had while developing it.
 
-* [Requirements](./Requirements.md)
-* [Design](./Design.md)
-* [Procedures](./Procedures.md)
-* [Problems](./Problems.md)
+* [Requirements](https://github.com/sdumencic/forwardToThePast/wiki/Requirements)
+* [Design](https://github.com/sdumencic/forwardToThePast/wiki/Design)
+* [Procedures](https://github.com/sdumencic/forwardToThePast/wiki/Procedures)
+* [Problems](https://github.com/sdumencic/forwardToThePast/wiki/Problems)
 
 # Collaborators
 Here you can find the role of each collaborator of this project.
 
-* [Collaborators](./Collaborators.md)
+* [Collaborators](https://github.com/sdumencic/forwardToThePast/wiki/Collaborators)
