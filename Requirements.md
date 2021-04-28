@@ -1,18 +1,11 @@
-[Use case diagram](#use-case-diagram)
-
-[Activity diagram](#activity-diagram)
-
-[Main menu](#main-menu)
-
-[Breakout](#breakout)
-
-[Pong](#pong)
-
-[Snake](#snake)
-
-[Space Invaders](#space-invaders)
-
-[Tetris](#tetris)
+- [Use case diagram](#use-case-diagram)
+- [Activity diagram](#activity-diagram)
+- [Main menu](#main-menu)
+- [Breakout](#breakout)
+- [Pong](#pong)
+- [Snake](#snake)
+- [Space Invaders](#space-invaders)
+- [Tetris](#tetris)
 
 # Use case diagram
 ![Use case diagram](./images/images/usecase.png)
