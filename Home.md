@@ -9,7 +9,7 @@ Here you can find how to play the game and graphic that we used.
 * [Space Invaders](./Space%20Invaders.md)
 * [Tetris](./Tetris.md)
 * [Pong](./Pong.md)
-* [Breakout](./Breakout.md)
+* [Breakout](https://github.com/sdumencic/forwardToThePast/wiki/Breakout)
 
 Main menu:
 * [Main menu](./Main%20Menu.md)
