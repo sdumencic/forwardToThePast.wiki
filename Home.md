@@ -7,7 +7,7 @@ This mobile application contains 5 arcade games made in Android Studio.
 Here you can find how to play the game and graphic that we used.
 * [Snake](./Snake.md)
 * [Space Invaders](./Space%20Invaders.md)
-* [Tetris](Tetris.md)
+* [Tetris](./Tetris.md)
 * [Pong](./Pong.md)
 * [Breakout](./Breakout.md)
 
