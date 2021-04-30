@@ -7,8 +7,8 @@
 | Conclusion week meeting                | Friday        | All collaborators                                | Comparison of goals made at the start of the week with results | Call    |
 | Problem solving meetings               | When needed   | Developer that has a problem                     | Brainstorming solutions for problems                           | Call    |
 
-# Requirements and design - meeting minutes
-## 12.04.2021.
+# Meeting minutes
+## 29.03.2021.
 
 ### Present:
 * sdumencic
@@ -24,7 +24,7 @@
 ### Meeting topic:
 Android Studio and Java education needed for developing the project.
 
-## 16.04.2021.
+## 02.04.2021.
 
 ### Present:
 * sdumencic
@@ -40,7 +40,7 @@ Android Studio and Java education needed for developing the project.
 ### Meeting topic:
 Android Studio and Java education needed for developing the project - progress.
 
-## 19.04.2021.
+## 05.04.2021.
 
 ### Present:
 * sdumencic
@@ -61,7 +61,9 @@ Requirements for each game.
 
 Project design.
 
-## 23.04.2021.
+Snake - started developing
+
+## 09.04.2021.
 
 ### Present:
 * sdumencic
@@ -81,14 +83,127 @@ Requirements for each game - agreed.
 
 Project design - agreed.
 
-# Developing - meeting minutes
+Snake - progress
 
+## 12.04.2021.
 
-# Testing - meeting minutes
+### Present:
+* sdumencic
 
+* Dario
 
+* DonSoleon
 
-# Fixing - meeting minutes
+* Sandro970
+
+* KittyKat09
+
+### Meeting topic:
+
+Desing and sound effects suggestions for eacth game.
+
+Snake - progress
+
+## 16.04.2021.
+
+### Present:
+* sdumencic
+
+* Dario
+
+* DonSoleon
+
+* Sandro970
+
+* KittyKat09
+
+### Meeting topic:
+
+Desing and sound effects suggestions for eacth game - showing examples.
+
+Snake - progress
+
+## 19.04.2021.
+
+### Present:
+* sdumencic
+
+* Dario
+
+* DonSoleon
+
+* Sandro970
+
+* KittyKat09
+
+### Meeting topic:
+
+Desing and sound effects suggestions for eacth game - needs to be finished until end of week.
+
+Wiki needs to be finished until end of the week.
+
+Snake - progress
+
+## 23.04.2021.
+
+### Present:
+* sdumencic
+
+* Dario
+
+* DonSoleon
+
+* Sandro970
+
+* KittyKat09
+
+### Meeting topic:
+Desing and sound effects suggestions for eacth game - finished.
+
+Wiki - finished
+
+Snake - progress
+
+## 26.04.2021.
+
+### Present:
+* sdumencic
+
+* Dario
+
+* DonSoleon
+
+* Sandro970
+
+* KittyKat09
+
+### Meeting topic:
+Planning to start other games.
+
+Milestones for each game 31.05.2021.
+
+Snake - progress
+
+## 30.04.2021.
+
+### Present:
+* sdumencic
+
+* Dario
+
+* DonSoleon
+
+* Sandro970
+
+* KittyKat09
+
+### Meeting topic:
+Desing and sound effects suggestions for eacth game - finished.
+
+Snake - progress
+
+Breakout - progress
+
 
 
 
