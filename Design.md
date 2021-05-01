@@ -1,8 +1,8 @@
 ![Design](./images/images/design.png)
 
 Each game consists of same parts.
-* Gameplay
-* Score
+* Game logic
+* Game view
 * Exit function
 
 The game can be chosen in the main menu.
