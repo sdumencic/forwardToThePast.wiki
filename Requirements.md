@@ -1,3 +1,5 @@
+- [WBS](#wbs)
+- [PERT](#pert)
 - [Use case diagram](#use-case-diagram)
 - [Activity diagram](#activity-diagram)
 - [Main menu](#main-menu)
@@ -6,6 +8,12 @@
 - [Snake](#snake)
 - [Space Invaders](#space-invaders)
 - [Tetris](#tetris)
+
+# WBS
+![WBS](./images/images/wbseng.png)
+
+# PERT
+![WBS](./images/images/perteng.png)
 
 # Use case diagram
 ![Use case diagram](./images/images/usecase.png)
