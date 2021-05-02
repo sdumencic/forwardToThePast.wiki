@@ -88,3 +88,26 @@
 ```
 
 # Breakout
+
+## IF conditions for checking if the ball made contact with the paddle
+
+```c
+	/*
+        4 hit conditions:
+            1) The ball's right edge overlaps with the paddle's left edge
+            2) The ball's left edge overlaps with the paddle's right edge
+            3) The ball's bottom edge overlaps with the paddle's top edge
+            4) The ball is not below the paddle
+        */
+        if (((ballX + ball.getWidth()) >= paddleX)
+        && (ballX <= paddleX + paddle.getWidth())
+        && (ballY + ball.getHeight() >= paddleY)
+        && (ballY + ball.getHeight() <= paddleY + paddle.getHeight())) {
+            if(mpHit != null && audioState) {
+                mpHit.start();
+            }
+            breakoutvelocity.setX(breakoutvelocity.getX() + 5); //increase speed
+            breakoutvelocity.setY(breakoutvelocity.getY() * -1); //change direction
+            points++;
+        }
+```
