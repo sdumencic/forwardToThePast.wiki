@@ -204,6 +204,27 @@ Snake - progress
 
 Breakout - progress
 
+## 03.05.2021.
 
+### Present:
+* sdumencic
 
+* Dario
 
+* DonSoleon
+
+* Sandro970
+
+* KittyKat09
+
+### Meeting topic:
+
+Snake - progress
+
+Breakout - progress
+
+Pong - progress
+
+Space Invaders - progress
+
+Tetris - progress
