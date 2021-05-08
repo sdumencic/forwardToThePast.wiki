@@ -228,3 +228,28 @@ Pong - progress
 Space Invaders - progress
 
 Tetris - progress
+
+## 07.05.2021.
+
+### Present:
+* sdumencic
+
+* Dario
+
+* DonSoleon
+
+* Sandro970
+
+* KittyKat09
+
+### Meeting topic:
+
+Snake - progress
+
+Breakout - progress
+
+Pong - progress
+
+Space Invaders - progress
+
+Tetris - progress
