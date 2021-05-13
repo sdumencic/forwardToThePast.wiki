@@ -111,3 +111,105 @@
             points++;
         }
 ```
+
+## Ball bouncing off the brick
+For a graphic representation of the idea - follow the link below:
+https://i.ibb.co/XVbfJVN/WINWORD-c-Lv4-MBNRP6.png
+
+The red lines represent how the bounce is calculated in those squares.
+For example - if the center of the ball is in the lower-left part of the 1B square, the ball hit the LEFT of the brick
+Whereas if the center of the ball is in the upper-right part of the 1B square, the ball hit the TOP of the brick
+
+Case 1) The center of the ball is above the brick.
+This can mean that:
+a) The center of the ball is directly above the brick
+b) The center of the ball is above the brick, but to the left of the left edge of the brick
+c) The center of the ball is above the brick, but to the right of the right edge of the brick
+
+Case 2) The center of the ball is below the brick.
+This can mean that:
+a) The center of the ball is directly below the brick
+b) The center of the ball is below the brick, but to the left of the left edge of the brick
+c) The center of the ball is below the brick, but to the right of the right edge of the brick
+
+Case 3) The center of the ball is:
+a) directly to the left of the left edge of the brick
+b) directly to the right of the right edge of the brick
+
+```c
+	if (top == 1) { //Case 1
+		if (right == 0 && left == 0) { //1.a)
+			if (HitFromSide != 1) {
+				breakoutvelocity.setY(breakoutvelocity.getY() * -1);
+                                HitFromSide = 1;
+			}
+		} else if (left == 1) { //1.b)
+			if (bricks[i].getTop() - ballCenterY >= bricks[i].getLeft() - ballCenterX) { //it's more top than left
+                                if (HitFromSide != 1) {
+                                    breakoutvelocity.setY(breakoutvelocity.getY() * -1);
+                                    HitFromSide = 1;
+                                }
+			} else { //it's more left than top
+                                if (HitFromSide != 4) {
+                                    breakoutvelocity.setX(breakoutvelocity.getX() * -1);
+                                    HitFromSide = 4;
+                                }
+                        }
+		} else { //1.c)
+                	if (bricks[i].getTop() - ballCenterY >= ballCenterX - bricks[i].getRight()) { //it's more top than right
+                        	if (HitFromSide != 1) {
+                                    breakoutvelocity.setY(breakoutvelocity.getY() * -1);
+                                    HitFromSide = 1;
+                                }
+			} else { //it's more right than top
+                                if (HitFromSide != 2) {
+                                    breakoutvelocity.setX(breakoutvelocity.getX() * -1);
+                                    HitFromSide = 2;
+                                }
+                        }
+		}
+	} else if (bottom == 1) { //Case 2
+		if (right == 0 && left == 0) { //2.a)
+			if (HitFromSide != 3) {
+				breakoutvelocity.setY(breakoutvelocity.getY() * -1);
+				HitFromSide = 3;
+			}
+		} else if (left == 1) { //2.b)
+                            if (ballCenterY - bricks[i].getBottom() >= bricks[i].getLeft() - ballCenterX) { //it's more bottom than left
+                                if (HitFromSide != 3) {
+                                    breakoutvelocity.setY(breakoutvelocity.getY() * -1);
+                                    HitFromSide = 3;
+                                }
+                            } else { //it's more left than bottom
+                                if (HitFromSide != 4) {
+                                    breakoutvelocity.setX(breakoutvelocity.getX() * -1);
+                                    HitFromSide = 4;
+                                }
+                            }
+		} else { //2.c)
+			if (ballCenterY - bricks[i].getBottom() >= ballCenterX - bricks[i].getRight()) { //it's more bottom than right
+                                if (HitFromSide != 3) {
+                                    breakoutvelocity.setY(breakoutvelocity.getY() * -1);
+                                    HitFromSide = 3;
+                                }
+			} else { //it's more right than top
+				if (HitFromSide != 2) {
+                                    breakoutvelocity.setX(breakoutvelocity.getX() * -1);
+                                    HitFromSide = 2;
+                                }
+                        }
+		}
+	} else { //Case 3
+		if (left == 1) {
+			if (HitFromSide != 4) {
+				breakoutvelocity.setX(breakoutvelocity.getX() * -1);
+                                HitFromSide = 4;
+                        }
+		} else if (right == 1) {
+			if (HitFromSide != 2) {
+				breakoutvelocity.setX(breakoutvelocity.getX() * -1);
+				HitFromSide = 2;
+			}
+		}
+	}
+```
