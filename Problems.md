@@ -5,6 +5,7 @@ Problems while developing games:
 
 [Adding svg images](https://stackoverflow.com/questions/34990236/how-to-use-svg-image-in-imageview)
 
+[Android studio stuck off screen](https://stackoverflow.com/questions/28874061/android-studio-the-emulator-is-stacked-outside-of-the-screen/28874348)
 
 # Loading Screen
 The main problem was making it responsive since android is used on smartphones and tablets.
