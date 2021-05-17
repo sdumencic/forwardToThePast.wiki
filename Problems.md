@@ -7,6 +7,8 @@ Problems while developing games:
 
 [Android studio stuck off screen](https://stackoverflow.com/questions/28874061/android-studio-the-emulator-is-stacked-outside-of-the-screen/28874348)
 
+[System UI not responding](https://stackoverflow.com/questions/63371056/the-system-ui-isnt-responding-in-android-emulator-flutter)
+
 # Loading Screen
 The main problem was making it responsive since android is used on smartphones and tablets.
 
