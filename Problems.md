@@ -25,3 +25,11 @@ Solved with [relative layout](https://developer.android.com/guide/topics/ui/layo
 # Space Invaders
 
 # Tetris
+
+# UI testing
+
+[Setup](https://developer.android.com/training/testing/espresso/setup#java)
+
+[Testing](https://evgenii.com/blog/testing-activity-in-android-studio-tutorial-part-3/)
+
+[ActivityScenario](https://developer.android.com/reference/androidx/test/rule/ActivityTestRule)
