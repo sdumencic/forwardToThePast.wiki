@@ -23,6 +23,23 @@ Solved with [relative layout](https://developer.android.com/guide/topics/ui/layo
 # Snake
 
 # Space Invaders
+[Error running android: Gradle project sync failed](https://stackoverflow.com/questions/29808199/error-running-android-gradle-project-sync-failed-please-fix-your-project-and-t)
+
+[Android emulator gets killed](https://stackoverflow.com/questions/36841461/error-android-emulator-gets-killed)
+
+[Failed to install Android SDK packages as some licences have not been accepted.](https://stackoverflow.com/questions/54273412/failed-to-install-the-following-android-sdk-packages-as-some-licences-have-not)
+
+[Package android.support.v7.app does not exist](https://stackoverflow.com/questions/57546020/package-android-support-v7-app-does-not-exist-error-in-androidstudio)
+
+[Android Studio - Failed to apply plugin](https://stackoverflow.com/questions/37086806/android-studio-failed-to-apply-plugin-id-com-android-application)
+
+[xml layout not updating](https://stackoverflow.com/questions/39941222/android-studio-layout-xml-not-updating)
+
+[Android getResources().getDrawable() is deprecated.](https://stackoverflow.com/questions/29041027/android-getresources-getdrawable-deprecated-api-22)
+
+[Button corner radius hasn't been applied.](https://stackoverflow.com/questions/9334618/rounded-button-in-android)
+
+[R. drawable cannot resolve image](https://stackoverflow.com/questions/11172582/r-drawable-cannot-resolve-image)
 
 # Tetris
 
