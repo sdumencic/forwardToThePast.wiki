@@ -280,3 +280,63 @@ Space Invaders - progress
 Tetris - progress
 
 Games need to be finished until end of week so that testing can start next week.
+
+## 14.05.2021.
+
+### Present:
+* sdumencic
+
+* Dario
+
+* DonSoleon
+
+* Sandro970
+
+* KittyKat09
+
+### Meeting topic:
+
+Snake - finished
+
+Breakout - finished
+
+Pong - finished
+
+Space Invaders - finished
+
+Tetris - finished
+
+## 17.05.2021.
+
+### Present:
+* sdumencic
+
+* Dario
+
+* DonSoleon
+
+* Sandro970
+
+* KittyKat09
+
+### Meeting topic:
+
+Testing schedule.
+
+## 21.05.2021.
+
+### Present:
+* sdumencic
+
+* Dario
+
+* DonSoleon
+
+* Sandro970
+
+* KittyKat09
+
+### Meeting topic:
+
+Testing analysis.
+Fixing bugs next week.
