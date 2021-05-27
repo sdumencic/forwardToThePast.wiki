@@ -213,3 +213,168 @@ b) directly to the right of the right edge of the brick
 		}
 	}
 ```
+
+
+# Space Invaders
+
+## Function for updating coordinates and status of all game objects.
+
+```c
+    /**
+     * Update() updates screen context and coordinates of all objects
+     * after every game action.
+     */
+    private void update() {
+        boolean bumped = false;
+
+        lost = false;
+
+        // Update spaceship coordinates
+        spaceShip.update(fps);
+
+        for (int i = 0; i < killed; i++) {
+            // Update invaders army and draw all the visible invaders.
+            if (invaders[i].getVisibility()) {
+                invaders[i].update(fps);
+
+                if (invaders[i].shootTheTarget(spaceShip.getX(),
+                        spaceShip.getLength())) {
+
+                    if (invadersBullets[nextBullet].shoot(invaders[i].getX() + invaders[i].getLength() / 2, invaders[i].getY(), laser.DOWN)) {
+                        nextBullet++;
+
+                        if (nextBullet == maxInvaderBullets) {
+                            nextBullet = 0;
+                        }
+                    }
+                }
+
+                // Turn the army in the other direction
+                if (invaders[i].getX() > screenX - invaders[i].getLength()
+                        || invaders[i].getX() < 0) {
+                    bumped = true;
+                }
+            }
+        }
+
+        // Update laser position
+        if (laser.getStatus()) {
+            laser.update(fps);
+        }
+
+        // Update bullet position
+        for (int i = 0; i < invadersBullets.length; i++) {
+            if (invadersBullets[i].getStatus()) {
+                invadersBullets[i].update(fps);
+            }
+        }
+
+
+        if (bumped) {
+            for (int i = 0; i < killed; i++) {
+                invaders[i].Swap();
+
+            }
+        }
+
+        if (laser.getRange() < 0) {
+            laser.setInactive();
+        }
+
+        for (int i = 0; i < invadersBullets.length; i++) {
+            if (invadersBullets[i].getRange() > screenY) {
+                invadersBullets[i].setInactive();
+            }
+        }
+
+        // Check if the laser managed to shoot the invader.
+        if (laser.getStatus()) {
+            for (int i = 0; i < killed; i++) {
+                if (invaders[i].getVisibility()) {
+                    if (RectF.intersects(laser.getRect(), invaders[i].getRect())) {
+                        invaders[i].setInvisible();
+
+                        // Shoot and pause
+                        laser.setInactive();
+
+                        score = score + 10;
+
+                        if (score == killed * 10) {
+                            // Player has won the game, get back to start view.
+                            if (sound) {
+                                MediaPlayer endSound = MediaPlayer.create(context, R.raw.space_invaders_end);
+                                endSound.start();
+                            }
+                            gameOver();
+                        }
+                    }
+                }
+            }
+        }
+
+        // Check if the bullets destroyed the bricks.
+        for (int i = 0; i < invadersBullets.length; i++) {
+            if (invadersBullets[i].getStatus()) {
+                for (int j = 0; j < remainingBricks; j++) {
+                    if (defence[j].getVisibility()) {
+                        if (RectF.intersects(invadersBullets[i].getRect(), defence[j].getRect())) {
+                            invadersBullets[i].setInactive();
+                            defence[j].setInvisible();
+                        }
+                    }
+                }
+            }
+        }
+
+        if (laser.getStatus()) {
+            for (int i = 0; i < remainingBricks; i++) {
+                if (defence[i].getVisibility()) {
+
+                    // Laser has been fired at the spaceship defence wall.
+                    if (RectF.intersects(laser.getRect(), defence[i].getRect())) {
+                        laser.setInactive();
+                        defence[i].setInvisible();
+                    }
+                }
+            }
+        }
+
+        for (int i = 0; i < invadersBullets.length; i++) {
+            if (invadersBullets[i].getStatus()) {
+
+                // Check if the bullets shot the ship.
+                if (RectF.intersects(spaceShip.getRect(), invadersBullets[i].getRect())) {
+                    invadersBullets[i].setInactive();
+                    lives--;
+
+                    if (lives == 0) {
+                        if (sound) {
+                            MediaPlayer endSound = MediaPlayer.create(context, R.raw.space_invaders_end);
+                            endSound.start();
+                        }
+                        gameOver();
+                    }
+                }
+            }
+        }
+
+
+        for (int i = 0; i < killed; i++) {
+            for (int j = 0; j < remainingBricks; j++) {
+                if (invaders[i].getVisibility() && defence[i].getVisibility()) {
+
+                    // Army reached the brick wall.
+                    // Game is lost.
+                    if (RectF.intersects(defence[j].getRect(), invaders[i].getRect())) {
+                        invadersBullets[i].setInactive();
+                        if (sound) {
+                            MediaPlayer endSound = MediaPlayer.create(context, R.raw.space_invaders_end);
+                            endSound.start();
+                        }
+                        gameOver();
+                    }
+                }
+            }
+        }
+    }
+```
