@@ -378,7 +378,7 @@ b) directly to the right of the right edge of the brick
         }
     }
 ```
-#Pong
+# Pong
 
 ## Angle of the bounce from paddle
 
