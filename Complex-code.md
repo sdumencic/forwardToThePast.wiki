@@ -425,6 +425,8 @@ There are 8 objects of balls that make up the balls trail.
 
 In the following chunk of code it is shown how they appear and once they are small enough reappear one after another.
 
+ShadowBall.quartet is a static integer variable that is used for timing the appearance of each subsequent part of the trail(ShadowBall), adding more dynamic parts to the game.
+
 ```c
 if(ShadowBall.quartet >= 0){
             shadowBall1.fade(ball);
