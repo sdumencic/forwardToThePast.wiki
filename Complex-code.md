@@ -418,6 +418,7 @@ Most left position will give us a value of 0, most right a value of 1. Any other
             }
         }
 ```
+## Trail
 Trail after the ball is being made as new instances of balls.
 
 There are 8 objects of balls that make up the balls trail.
