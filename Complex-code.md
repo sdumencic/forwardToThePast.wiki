@@ -378,3 +378,37 @@ b) directly to the right of the right edge of the brick
         }
     }
 ```
+#Pong
+
+## Angle of the bounce from paddle
+
+```c
+ if (ball.y + ball.height > paddle.y && ball.x + ball.width > paddle.x && ball.x < paddle.x + paddle.width && ball.y < screenY - ball.height) {
+            startMp4();
+
+            float Vkut = (ball.x + ball.width / 2) - paddle.x;
+            float kut = Vkut / paddle.width;
+            System.out.println(Vkut + " " + kut);
+            if (kut < 0.2) {
+                ball.speedX = -15;
+                ball.speedY = -15;
+            } else if (kut < 0.4 && kut >= 0.2) {
+                ball.speedX = -10;
+                ball.speedY = -20;
+            } else if (kut < 0.6 && kut >= 0.4) {
+                if (kut > 0.5) {
+                    ball.speedX = -4;
+                } else {
+                    ball.speedX = 4;
+                }
+
+                ball.speedY = -26;
+            } else if (kut < 0.8 && kut >= 0.6) {
+                ball.speedX = 10;
+                ball.speedY = -20;
+            } else if (kut >= 0.8) {
+                ball.speedX = 15;
+                ball.speedY = -15;
+            }
+        }
+```
