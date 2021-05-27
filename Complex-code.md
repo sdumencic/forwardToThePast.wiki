@@ -382,6 +382,8 @@ b) directly to the right of the right edge of the brick
 
 ## Angle of the bounce from paddle
 
+In following chunk of code it is shown how we have dealt with bouncing and different angles of the ball. In first "if" statement it is checked whether the ball "touched" the paddle. If it did we can calculate at what angle it came onto a paddle. It is done so by checking how far from from the center of the paddle it is. Most left position will give us a value of 0, most right a value of 1. Any other value gives a number ranging from 0 to 1 which is then compared and a ball is given new movement speeds in both axis.
+
 ```c
  if (ball.y + ball.height > paddle.y && ball.x + ball.width > paddle.x && ball.x < paddle.x + paddle.width && ball.y < screenY - ball.height) {
             startMp4();
