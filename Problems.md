@@ -19,6 +19,11 @@ Solved with [relative layout](https://developer.android.com/guide/topics/ui/layo
 # Breakout
 
 # Pong
+[Solving transparency for trail of the ball](https://stackoverflow.com/questions/15084128/how-to-make-bitmap-transparent)
+
+[Resizing ball's trail](https://stackoverflow.com/questions/10413659/how-to-resize-image-in-android)
+
+[Score for upper player solved by rotating](https://stackoverflow.com/questions/14294532/canvas-drawtext-direction/14294899)
 
 # Snake
 
