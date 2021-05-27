@@ -418,3 +418,87 @@ Most left position will give us a value of 0, most right a value of 1. Any other
             }
         }
 ```
+Trail after the ball is being made as new instances of balls.
+
+There are 8 objects of balls that make up the balls trail.
+
+In the following chunk of code it is shown how they appear and once they are small enough reappear one after another.
+
+```c
+if(ShadowBall.quartet >= 0){
+            shadowBall1.fade(ball);
+            if(ShadowBall.quartet==0 && shadowBall1.height <= ball.height / 1.2){
+                ShadowBall.quartet++;
+            }
+        }
+        if(ShadowBall.quartet >= 1){
+            shadowBall2.fade(ball);
+            if(ShadowBall.quartet==1 && shadowBall2.height <= ball.height / 1.2){
+                ShadowBall.quartet++;
+            }
+        }
+        if(ShadowBall.quartet >= 2){
+            shadowBall3.fade(ball);
+            if(ShadowBall.quartet==2 && shadowBall3.height <= ball.height / 1.2){
+                ShadowBall.quartet++;
+            }
+        }
+        if(ShadowBall.quartet >= 3){
+            shadowBall4.fade(ball);
+            if(ShadowBall.quartet==3 && shadowBall4.height <= ball.height / 1.2){
+                ShadowBall.quartet++;
+            }
+        }
+        if(ShadowBall.quartet >= 4){
+            shadowBall5.fade(ball);
+            if(ShadowBall.quartet==4 && shadowBall5.height <= ball.height / 1.2){
+                ShadowBall.quartet++;
+            }
+        }
+        if(ShadowBall.quartet >= 5){
+            shadowBall6.fade(ball);
+            if(ShadowBall.quartet==5 && shadowBall6.height <= ball.height / 1.2){
+                ShadowBall.quartet++;
+            }
+        }
+        if(ShadowBall.quartet >= 6){
+            shadowBall7.fade(ball);
+            if(ShadowBall.quartet==6 && shadowBall7.height <= ball.height / 1.2){
+                ShadowBall.quartet++;
+            }
+        }
+        if(ShadowBall.quartet >= 7){
+            shadowBall8.fade(ball);
+            if(ShadowBall.quartet==7 && shadowBall8.height <= ball.height / 1.2){
+                ShadowBall.quartet++;
+            }
+        }
+```
+Function fade inside ShadowBall class:
+
+```c
+public void fade(Ball ball) {
+        if (this.isVisible == false) {
+            this.y = ball.y;
+            this.x = ball.x;
+            this.isVisible = true;
+            this.width = ball.width;
+            this.height = ball.height;
+            this.ball = Bitmap.createScaledBitmap(ball.ball, (int) (ball.width / 1.2), (int) (ball.height / 1.2), false);
+        } else {
+
+            if (this.width <= 12 || this.width <= 12) {
+                x = 2000;
+                y = 2000;
+                this.isVisible = false;
+            } else {
+                height /= 1.1;
+                width /= 1.1;
+                x += 1;
+                y += 1;
+                this.ball = Bitmap.createScaledBitmap(ball.ball, width, height, false);
+            }
+        }
+
+    }
+```
