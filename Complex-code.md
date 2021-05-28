@@ -506,9 +506,9 @@ public void fade(Ball ball) {
     }
 ```
 
-#Tetris
+# Tetris
 
-##Super rotation system (SRS)
+## Super rotation system (SRS)
 Super Rotation System, or SRS is the current Tetris Guideline standard for how tetrominoes behave. SRS represents where and how tetrominoes spawn, how they rotate, and what wall kicks they may perform. 
 This function tests for one of the 28 options of SRS, for each move and each piece, rotating them in a possible (legal) way by translating their points.
 
@@ -625,26 +625,6 @@ public void SRS(Point a, Point b, Point c, Point d) {
                                     } else {
                                         translatePoints(1, -2);
                                     }
-                                } else {
-                                    if (rotationEffortTries == 1) {
-                                        translatePoints(-1, 0);
-                                    } else if (rotationEffortTries == 2) {
-                                        translatePoints(-1, 1);
-                                    } else if (rotationEffortTries == 3) {
-                                        translatePoints(0, -2);
-                                    } else {
-                                        translatePoints(-1, -2);
-                                    }
-                                }
-                            } else {
-                                if (rotationEffortTries == 1) {
-                                    translatePoints(-1, 0);
-                                } else if (rotationEffortTries == 2) {
-                                    translatePoints(-1, -1);
-                                } else if (rotationEffortTries == 3) {
-                                    translatePoints(0, 2);
-                                } else {
-                                    translatePoints(-1, 2);
-                                }
+                                } 
                             }...
 ```
