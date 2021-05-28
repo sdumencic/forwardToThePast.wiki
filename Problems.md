@@ -57,6 +57,10 @@ Solved with [relative layout](https://developer.android.com/guide/topics/ui/layo
 
 # Tetris
 
+[Rotating tetris pieces by translating them](https://stackoverflow.com/questions/16090855/java-tetris-using-transpose-to-rotate-a-piece)
+
+[Sound queues not working (since not playing in main activity)](https://stackoverflow.com/questions/40074475/error-with-mediaplayer-createthis-r-raw-sound-when-not-in-oncreate)
+
 # UI testing
 
 [Setup](https://developer.android.com/training/testing/espresso/setup#java)
