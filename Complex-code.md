@@ -505,3 +505,146 @@ public void fade(Ball ball) {
 
     }
 ```
+
+#Tetris
+
+##Super rotation system (SRS)
+Super Rotation System, or SRS is the current Tetris Guideline standard for how tetrominoes behave. SRS represents where and how tetrominoes spawn, how they rotate, and what wall kicks they may perform. 
+This function tests for one of the 28 options of SRS, for each move and each piece, rotating them in a possible (legal) way by translating their points.
+
+```c
+public void SRS(Point a, Point b, Point c, Point d) {
+        rotationEffortTries++;
+        try {
+            if (tetrisBoardLock[a.x][a.y] || tetrisBoardLock[b.x][b.y] || tetrisBoardLock[c.x][c.y] || tetrisBoardLock[d.x][d.y]) {
+                tetrisBoard[500][500] = true;
+            } else {
+                tetrisBoard[a.x][a.y] = true;
+                tetrisBoard[b.x][b.y] = true;
+                tetrisBoard[c.x][c.y] = true;
+                tetrisBoard[d.x][d.y] = true;
+                tetrisBoardColor[a.x][a.y] = random;
+                tetrisBoardColor[b.x][b.y] = random;
+                tetrisBoardColor[c.x][c.y] = random;
+                tetrisBoardColor[d.x][d.y] = random;
+            }
+            ghostPiece();
+            showBoard();
+            rotationEffortTries = 0;
+            return;
+        } catch (Exception cannotRotate) {
+
+            if (rotationType == 0) {
+                SRS(Rotation.pp1, Rotation.pp2, Rotation.pp3, Rotation.pp4);
+                if (rotationRight) {
+                    rotation.rotateAmount -= 1;
+                    if (rotation.rotateAmount <= -1) {
+                        rotation.rotateAmount += 4;
+                    }
+                } else {
+                    rotation.rotateAmount += 1;
+                    if (rotation.rotateAmount >= 4) {
+                        rotation.rotateAmount -= 4;
+                    }
+                }
+            } else {
+                copyPoints();
+                if (rotationType == 2) {
+                    if (rotationEffortTries == 1) {
+                        if (rotationRight) {
+                            translatePoints(-1, 0);
+                        } else {
+                            translatePoints(1, 0);
+                        }
+                        SRS(pc1, pc2, pc3, pc4);
+                    } else if (rotationEffortTries == 2) {
+                        if (!rotationRight) {
+                            translatePoints(1, 0);
+                        } else {
+                            translatePoints(-1, 0);
+                        }
+                        SRS(pc1, pc2, pc3, pc4);
+                    }...
+                } else {
+                    if (rotationEffortTries >= 5) {
+                        SRS(Rotation.pp1, Rotation.pp2, Rotation.pp3, Rotation.pp4);
+                    } else {
+                        int rotationAmount;
+                        if (rotationRight) {
+                            rotationAmount = rotation.rotateAmount - 1;
+                            if (rotationAmount == -1) {
+                                rotationAmount += 4;
+                            }
+                        } else {
+                            rotationAmount = rotation.rotateAmount + 1;
+                            if (rotationAmount == 4) {
+                                rotationAmount -= 4;
+                            }
+                        }
+                        if (random != 4) {
+                            if (rotationAmount == 0) {
+                                if (rotationRight) {
+                                    if (rotationEffortTries == 1) {
+                                        translatePoints(-1, 0);
+                                    } else if (rotationEffortTries == 2) {
+                                        translatePoints(-1, 1);
+                                    } else if (rotationEffortTries == 3) {
+                                        translatePoints(0, -2);
+                                    } else {
+                                        translatePoints(-1, -2);
+                                    }
+                                } else {
+                                    if (rotationEffortTries == 1) {
+                                        translatePoints(1, 0);
+                                    } else if (rotationEffortTries == 2) {
+                                        translatePoints(1, 1);
+                                    } else if (rotationEffortTries == 3) {
+                                        translatePoints(0, -2);
+                                    } else {
+                                        translatePoints(1, -2);
+                                    }
+                                }
+                            } else if (rotationAmount == 1) {
+                                if (rotationEffortTries == 1) {
+                                    translatePoints(1, 0);
+                                } else if (rotationEffortTries == 2) {
+                                    translatePoints(1, -1);
+                                } else if (rotationEffortTries == 3) {
+                                    translatePoints(0, 2);
+                                } else {
+                                    translatePoints(1, 2);
+                                }
+                            } else if (rotationAmount == 2) {
+                                if (rotationRight) {
+                                    if (rotationEffortTries == 1) {
+                                        translatePoints(1, 0);
+                                    } else if (rotationEffortTries == 2) {
+                                        translatePoints(1, 1);
+                                    } else if (rotationEffortTries == 3) {
+                                        translatePoints(0, -2);
+                                    } else {
+                                        translatePoints(1, -2);
+                                    }
+                                } else {
+                                    if (rotationEffortTries == 1) {
+                                        translatePoints(-1, 0);
+                                    } else if (rotationEffortTries == 2) {
+                                        translatePoints(-1, 1);
+                                    } else if (rotationEffortTries == 3) {
+                                        translatePoints(0, -2);
+                                    } else {
+                                        translatePoints(-1, -2);
+                                    }
+                                }
+                            } else {
+                                if (rotationEffortTries == 1) {
+                                    translatePoints(-1, 0);
+                                } else if (rotationEffortTries == 2) {
+                                    translatePoints(-1, -1);
+                                } else if (rotationEffortTries == 3) {
+                                    translatePoints(0, 2);
+                                } else {
+                                    translatePoints(-1, 2);
+                                }
+                            }...
+```
