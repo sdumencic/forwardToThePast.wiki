@@ -34,6 +34,8 @@ Solved with [relative layout](https://developer.android.com/guide/topics/ui/layo
 
 # Snake
 
+[Getting screen dimensions](https://stackoverflow.com/questions/1016896/how-to-get-screen-dimensions-as-pixels-in-android)
+
 # Space Invaders
 [Error running android: Gradle project sync failed](https://stackoverflow.com/questions/29808199/error-running-android-gradle-project-sync-failed-please-fix-your-project-and-t)
 
