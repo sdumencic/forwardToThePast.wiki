@@ -17,6 +17,13 @@ The image was either disproportional or there was a white gap.
 Solved with [relative layout](https://developer.android.com/guide/topics/ui/layout/relative).
 
 # Breakout
+[Collision detection / overlapping objects solution 1](https://stackoverflow.com/questions/13390333/two-rectangles-intersection)
+
+[Collision detection / overlapping objectes solution 2](https://stackoverflow.com/questions/44642029/android-studio-collision)
+
+[Pass something to a new activity](https://stackoverflow.com/questions/2459524/how-can-i-pass-a-bitmap-object-from-one-activity-to-another)
+
+[Android Studio window stuck offscreen](https://www.sevenforums.com/tutorials/77361-move-window-keyboard.html)
 
 # Pong
 [Solving transparency for trail of the ball](https://stackoverflow.com/questions/15084128/how-to-make-bitmap-transparent)
