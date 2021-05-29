@@ -1,3 +1,21 @@
+OOP metrics calculated with [jasome](https://github.com/rodhilton/jasome)
+Mean values for package metrics calculated with [oop metric caluclator for package metrics](https://github.com/sdumencic/oop-metric-calculator)
+
+Mean values for package metrics:
+```
+a: 0.03333333333333333
+ccrc: 8.888888889
+ca: 1.1666666666666667
+ce: 1.5
+dms: 0.374074074
+instability: 0.5925925926666666
+noc: 6.0
+noi: 0.16666666666666666
+pkgrci: 8.888997192333333
+pkgtci: 799.5416666666666
+tloc: 57.57575757575758
+```
+
 ```c
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <Project sourceDir="/home/stella/Documents/programsko/jasome-0.6.8-alpha/../forwardToThePast">
