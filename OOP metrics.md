@@ -1,5 +1,6 @@
 OOP metrics calculated with [jasome](https://github.com/rodhilton/jasome)
 Mean values for package metrics calculated with [oop metric caluclator for package metrics](https://github.com/sdumencic/oop-metric-calculator)
+[Meaning of each oop metric](https://www.sdmetrics.com/manual/Metrics_package.html)
 
 Mean values for package metrics:
 ```
@@ -11,9 +12,6 @@ dms: 0.374074074
 instability: 0.5925925926666666
 noc: 6.0
 noi: 0.16666666666666666
-pkgrci: 8.888997192333333
-pkgtci: 799.5416666666666
-tloc: 57.57575757575758
 ```
 
 ```c
